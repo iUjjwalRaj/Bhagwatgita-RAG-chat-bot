@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables & secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local vector store (regenerated from bhagavad_gita.pdf)
+chroma_db/
+
+# macOS
+.DS_Store
